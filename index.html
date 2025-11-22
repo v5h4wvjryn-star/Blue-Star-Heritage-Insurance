@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Star Heritage Insurance | Government & Municipal Insurance Solutions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #003d7a;
+            --secondary-blue: #0052a3;
+            --accent-gold: #c5a572;
+            --light-gray: #f5f7fa;
+            --medium-gray: #e8ecf1;
+            --text-dark: #1a2332;
+            --text-gray: #5a6c7d;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background: white;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Garamond', 'Georgia', serif;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        /* Header & Navigation */
+        .header {
+            background: white;
+            border-bottom: 1px solid var(--medium-gray);
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            height: 70px;
+            width: auto;
+        }
+
+        .logo-star {
+            color: var(--accent-gold);
+            font-size: 32px;
+        }
+
+        .tagline {
+            font-size: 13px;
+            color: var(--text-gray);
+            font-style: italic;
+            border-left: 2px solid var(--accent-gold);
+            padding-left: 18px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.3s;
+            letter-spacing: 0.3px;
+        }
+
+        nav a:hover {
+            color: var(--secondary-blue);
+        }
+
+        .cta-button {
+            background: var(--primary-blue);
+            color: white !important;
+            padding: 12px 28px;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .cta-button:hover {
+            background: var(--secondary-blue);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #00569e 100%);
+            color: white;
+            padding: 120px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                repeating-linear-gradient(
+                    90deg,
+                    transparent,
+                    transparent 50px,
+                    rgba(255,255,255,0.03) 50px,
+                    rgba(255,255,255,0.03) 100px
+                );
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 25px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        .hero-subtitle {
+            font-size: 22px;
+            margin-bottom: 15px;
+            font-weight: 300;
+            color: rgba(255,255,255,0.95);
+        }
+
+        .hero-description {
+            font-size: 18px;
+            margin-bottom: 40px;
+            line-height: 1.8;
+            color: rgba(255,255,255,0.9);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 16px 40px;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--accent-gold);
+            color: var(--primary-blue);
+        }
+
+        .btn-primary:hover {
+            background: #d4b780;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(197, 165, 114, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary-blue);
+        }
+
+        /* Trust Bar */
+        .trust-bar {
+            background: var(--light-gray);
+            padding: 40px;
+            text-align: center;
+            border-bottom: 1px solid var(--medium-gray);
+        }
+
+        .trust-items {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .trust-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .trust-icon {
+            font-size: 42px;
+            color: var(--accent-gold);
+            margin-bottom: 15px;
+        }
+
+        .trust-item h4 {
+            font-size: 18px;
+            color: var(--primary-blue);
+            margin-bottom: 8px;
+        }
+
+        .trust-item p {
+            font-size: 14px;
+            color: var(--text-gray);
+        }
+
+        /* Sections */
+        .section {
+            padding: 90px 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-alternate {
+            background: var(--light-gray);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 42px;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+
+        .section-header p {
+            font-size: 18px;
+            color: var(--text-gray);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 45px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-top: 4px solid var(--accent-gold);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+
+        .service-icon {
+            font-size: 48px;
+            color: var(--secondary-blue);
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .service-card h3 {
+            font-size: 26px;
+            color: var(--primary-blue);
+            margin-bottom: 18px;
+        }
+
+        .service-card p {
+            color: var(--text-gray);
+            margin-bottom: 20px;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .service-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .service-list li {
+            padding: 10px 0;
+            color: var(--text-gray);
+            border-bottom: 1px solid var(--medium-gray);
+            font-size: 14px;
+        }
+
+        .service-list li:last-child {
+            border-bottom: none;
+        }
+
+        .service-list li:before {
+            content: "✓";
+            color: var(--accent-gold);
+            font-weight: bold;
+            margin-right: 12px;
+            font-size: 16px;
+        }
+
+        /* Why Choose Section */
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 35px;
+            margin-top: 50px;
+        }
+
+        .why-item {
+            display: flex;
+            gap: 25px;
+            padding: 30px;
+            background: white;
+            border-radius: 6px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+        }
+
+        .why-number {
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--accent-gold);
+            line-height: 1;
+            min-width: 60px;
+        }
+
+        .why-content h4 {
+            font-size: 20px;
+            color: var(--primary-blue);
+            margin-bottom: 12px;
+        }
+
+        .why-content p {
+            color: var(--text-gray);
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+            margin-top: 50px;
+        }
+
+        .about-text h3 {
+            font-size: 32px;
+            color: var(--primary-blue);
+            margin-bottom: 25px;
+        }
+
+        .about-text p {
+            color: var(--text-gray);
+            margin-bottom: 20px;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .mission-vision {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        .mission-item {
+            margin-bottom: 35px;
+        }
+
+        .mission-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .mission-item h4 {
+            font-size: 20px;
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .mission-icon {
+            color: var(--accent-gold);
+            font-size: 24px;
+        }
+
+        .mission-item p {
+            color: var(--text-gray);
+            font-size: 15px;
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        /* Value Prop Section */
+        .value-prop-box {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            color: white;
+            padding: 60px;
+            border-radius: 8px;
+            margin-top: 50px;
+            box-shadow: 0 8px 30px rgba(0,61,122,0.2);
+        }
+
+        .value-prop-box h3 {
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: white;
+        }
+
+        .value-prop-box p {
+            font-size: 17px;
+            line-height: 1.9;
+            color: rgba(255,255,255,0.95);
+        }
+
+        .value-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .value-feature {
+            display: flex;
+            align-items: start;
+            gap: 15px;
+        }
+
+        .value-feature-icon {
+            font-size: 24px;
+            color: var(--accent-gold);
+        }
+
+        .value-feature-text {
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* Contact Section */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-top: 50px;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 45px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        .contact-info h3 {
+            font-size: 28px;
+            color: var(--primary-blue);
+            margin-bottom: 30px;
+        }
+
+        .contact-item {
+            margin-bottom: 25px;
+            display: flex;
+            align-items: start;
+            gap: 20px;
+        }
+
+        .contact-item-icon {
+            font-size: 24px;
+            color: var(--accent-gold);
+            min-width: 30px;
+        }
+
+        .contact-item-content h4 {
+            font-size: 16px;
+            color: var(--primary-blue);
+            margin-bottom: 5px;
+        }
+
+        .contact-item-content p {
+            color: var(--text-gray);
+            font-size: 15px;
+        }
+
+        .contact-item-content a {
+            color: var(--secondary-blue);
+            text-decoration: none;
+        }
+
+        .contact-item-content a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 45px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        .contact-form h3 {
+            font-size: 28px;
+            color: var(--primary-blue);
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid var(--medium-gray);
+            border-radius: 4px;
+            font-size: 15px;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary-blue);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            background: var(--primary-blue);
+            color: white;
+            padding: 16px 40px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            background: var(--secondary-blue);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h4 {
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255,255,255,0.7);
+            font-size: 14px;
+            line-height: 1.8;
+            text-decoration: none;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-gold);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            color: rgba(255,255,255,0.5);
+            font-size: 13px;
+        }
+
+        .footer-logo {
+            height: 60px;
+            width: auto;
+            margin-bottom: 15px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .services-grid,
+            .why-grid,
+            .about-content,
+            .contact-content,
+            .value-features {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section {
+                padding: 60px 20px;
+            }
+
+            .hero {
+                padding: 80px 20px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero-subtitle {
+                font-size: 18px;
+            }
+
+            .section-header h2 {
+                font-size: 32px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .logo {
+                height: 50px;
+            }
+
+            .footer-logo {
+                height: 45px;
+            }
+
+            .tagline {
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo-section">
+                <img src="/mnt/user-data/uploads/BSH_Insurance.png" alt="Blue Star Heritage Insurance" class="logo">
+                <div class="tagline">Protecting Texas Communities Since Establishment</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Solutions</a></li>
+                    <li><a href="#why-choose">Why Choose Us</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact" class="cta-button">Request Consultation</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Texas' Most Trusted Partner for Public Sector Risk Management</h1>
+            <p class="hero-subtitle">Delivering Comprehensive Insurance Solutions for Municipalities, Counties, and Public Institutions</p>
+            <p class="hero-description">
+                At Blue Star Heritage Insurance, we specialize in protecting the communities that protect us. With deep expertise in public sector risk management and a commitment to fiscal stewardship, we deliver transparent, reliable insurance solutions that safeguard taxpayer resources and strengthen public infrastructure across Texas.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Request RFP Response</a>
+                <a href="#services" class="btn-secondary">Explore Solutions</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <div class="trust-items">
+            <div class="trust-item">
+                <div class="trust-icon">🛡️</div>
+                <h4>Government-Grade Security</h4>
+                <p>Comprehensive coverage designed for public entities</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">⚖️</div>
+                <h4>Regulatory Compliance</h4>
+                <p>Full adherence to Texas public sector requirements</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">💼</div>
+                <h4>Fiscal Accountability</h4>
+                <p>Transparent pricing and long-term cost control</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">⏱️</div>
+                <h4>Rapid Response</h4>
+                <p>Dedicated support for urgent public sector needs</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="section-header">
+            <h2>Comprehensive Insurance Solutions</h2>
+            <p>Tailored coverage designed to meet the unique needs of government agencies, commercial enterprises, and private clients across Texas</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Government & Public Sector -->
+            <div class="service-card">
+                <span class="service-icon">🏛️</span>
+                <h3>Government & Municipal</h3>
+                <p>Specialized insurance solutions for cities, counties, school districts, utilities, and public safety agencies. Our government-focused practice delivers the accountability, cost control, and comprehensive coverage that public entities require.</p>
+                <ul class="service-list">
+                    <li>Municipal General Liability</li>
+                    <li>Public Officials & Law Enforcement Liability</li>
+                    <li>Property & Fleet Coverage</li>
+                    <li>Workers' Compensation for Public Employees</li>
+                    <li>Cyber & Data Protection</li>
+                    <li>Infrastructure & Public Works Coverage</li>
+                    <li>School District & Educational Institution Insurance</li>
+                    <li>Emergency Services & First Responder Coverage</li>
+                </ul>
+            </div>
+
+            <!-- Commercial & Contractors -->
+            <div class="service-card">
+                <span class="service-icon">🏗️</span>
+                <h3>Commercial & Contractors</h3>
+                <p>Robust insurance programs for businesses, contractors, and commercial operations. We protect your business assets, employees, and operations with comprehensive coverage tailored to your industry.</p>
+                <ul class="service-list">
+                    <li>General Liability & Commercial Property</li>
+                    <li>Contractor's Insurance & Bonds</li>
+                    <li>Commercial Auto & Fleet Management</li>
+                    <li>Workers' Compensation</li>
+                    <li>Professional Liability & E&O</li>
+                    <li>Business Interruption Insurance</li>
+                    <li>Equipment & Tool Coverage</li>
+                    <li>Umbrella & Excess Liability</li>
+                </ul>
+            </div>
+
+            <!-- Personal Insurance -->
+            <div class="service-card">
+                <span class="service-icon">🏡</span>
+                <h3>Personal Insurance</h3>
+                <p>Comprehensive personal insurance solutions designed to protect you, your family, and your assets. From homes to vehicles to personal liability, we provide the peace of mind you deserve.</p>
+                <ul class="service-list">
+                    <li>Homeowners & Property Insurance</li>
+                    <li>Auto & Vehicle Coverage</li>
+                    <li>Personal Umbrella Liability</li>
+                    <li>Renters Insurance</li>
+                    <li>Valuable Items & Collections</li>
+                    <li>Life Insurance Solutions</li>
+                    <li>Recreational Vehicle & Boat Coverage</li>
+                    <li>Personal Cyber Protection</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section id="why-choose" class="section section-alternate">
+        <div class="section-header">
+            <h2>Why Government Agencies Choose Blue Star Heritage</h2>
+            <p>We understand the unique challenges facing public sector organizations and deliver solutions built on integrity, responsiveness, and fiscal responsibility</p>
+        </div>
+
+        <div class="why-grid">
+            <div class="why-item">
+                <div class="why-number">01</div>
+                <div class="why-content">
+                    <h4>Public Sector Expertise</h4>
+                    <p>Deep understanding of government operations, budgeting cycles, procurement processes, and regulatory requirements. We speak your language and understand your constraints.</p>
+                </div>
+            </div>
+
+            <div class="why-item">
+                <div class="why-number">02</div>
+                <div class="why-content">
+                    <h4>Taxpayer Stewardship</h4>
+                    <p>Every dollar matters. Our transparent pricing models and long-term cost control strategies help you maximize value while protecting public resources.</p>
+                </div>
+            </div>
+
+            <div class="why-item">
+                <div class="why-number">03</div>
+                <div class="why-content">
+                    <h4>Rapid Response Times</h4>
+                    <p>When public safety is on the line, speed matters. Our dedicated government relations team provides faster response times for claims, coverage questions, and urgent needs.</p>
+                </div>
+            </div>
+
+            <div class="why-item">
+                <div class="why-number">04</div>
+                <div class="why-content">
+                    <h4>Financial Stability</h4>
+                    <p>Backed by the comprehensive Blue Star Equity Group ecosystem, we provide the financial strength and long-term stability that government contracts require.</p>
+                </div>
+            </div>
+
+            <div class="why-item">
+                <div class="why-number">05</div>
+                <div class="why-content">
+                    <h4>Risk Management Partnership</h4>
+                    <p>We're not just an insurance provider—we're your risk management partner. Proactive strategies to reduce claims, control costs, and protect communities.</p>
+                </div>
+            </div>
+
+            <div class="why-item">
+                <div class="why-number">06</div>
+                <div class="why-content">
+                    <h4>Community Infrastructure Focus</h4>
+                    <p>Specialized coverage for the critical infrastructure that keeps Texas communities running—from water utilities to transportation to emergency services.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Value Proposition Box -->
+        <div class="value-prop-box">
+            <h3>The Blue Star Heritage Value Proposition</h3>
+            <p>BSHI delivers a uniquely stable, service-driven, and fully accountable insurance solution for public entities. We combine deep risk-management expertise with the financial strength of the Blue Star ecosystem to provide transparent pricing, long-term cost control, faster response times, and tailored coverage for municipalities, counties, school districts, utilities, and public safety agencies.</p>
+            
+            <div class="value-features">
+                <div class="value-feature">
+                    <div class="value-feature-icon">✓</div>
+                    <div class="value-feature-text">Stability & long-term partnership approach</div>
+                </div>
+                <div class="value-feature">
+                    <div class="value-feature-icon">✓</div>
+                    <div class="value-feature-text">Fiscal responsibility & cost predictability</div>
+                </div>
+                <div class="value-feature">
+                    <div class="value-feature-icon">✓</div>
+                    <div class="value-feature-text">Enhanced response times for public sector clients</div>
+                </div>
+                <div class="value-feature">
+                    <div class="value-feature-icon">✓</div>
+                    <div class="value-feature-text">Protection of citizens & public infrastructure</div>
+                </div>
+                <div class="value-feature">
+                    <div class="value-feature-icon">✓</div>
+                    <div class="value-feature-text">Full regulatory compliance & accountability</div>
+                </div>
+                <div class="value-feature">
+                    <div class="value-feature-icon">✓</div>
+                    <div class="value-feature-text">Tailored solutions for unique government needs</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-header">
+            <h2>About Blue Star Heritage Insurance</h2>
+            <p>A legacy of trust, integrity, and unwavering commitment to the communities we serve</p>
+        </div>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Our Commitment to Texas</h3>
+                <p>Blue Star Heritage Insurance was founded on a simple but powerful principle: the organizations that protect and serve our communities deserve insurance partners who understand their mission and share their values.</p>
+                
+                <p>As part of the Blue Star Equity Group family, we bring institutional strength and financial stability while maintaining the personal service and local expertise that Texas municipalities and businesses expect. Our team combines decades of public sector experience with cutting-edge risk management strategies to deliver comprehensive insurance solutions that work.</p>
+                
+                <p>Whether you're a city manager protecting taxpayer resources, a contractor building Texas infrastructure, or a family safeguarding your most valuable assets, Blue Star Heritage Insurance provides the coverage, expertise, and partnership you need to face the future with confidence.</p>
+                
+                <p>We don't just provide insurance—we build lasting relationships based on transparency, accountability, and a shared commitment to protecting what matters most.</p>
+            </div>
+
+            <div class="mission-vision">
+                <div class="mission-item">
+                    <h4><span class="mission-icon">🎯</span> Our Mission</h4>
+                    <p>"To protect the communities we serve by delivering reliable, transparent, and forward-looking insurance solutions that strengthen public safety, safeguard taxpayer resources, and support the long-term stability of cities, counties, and public institutions across Texas."</p>
+                </div>
+
+                <div class="mission-item">
+                    <h4><span class="mission-icon">👁️</span> Our Vision</h4>
+                    <p>"To become Texas' most trusted partner for municipal and county risk management—known for integrity, responsiveness, and a commitment to helping public agencies reduce risk, control costs, and protect the people, assets, and infrastructure that keep our communities running."</p>
+                </div>
+
+                <div class="mission-item">
+                    <h4><span class="mission-icon">⭐</span> Our Values</h4>
+                    <p>Integrity. Accountability. Excellence. Community. These aren't just words—they're the foundation of everything we do. We measure our success not by policies sold, but by communities protected and relationships built.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alternate">
+        <div class="section-header">
+            <h2>Let's Protect Your Future Together</h2>
+            <p>Whether you're responding to an RFP, seeking a quote, or exploring coverage options, our team is ready to help</p>
+        </div>
+
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                
+                <div class="contact-item">
+                    <div class="contact-item-icon">📍</div>
+                    <div class="contact-item-content">
+                        <h4>Corporate Headquarters</h4>
+                        <p>Blue Star Heritage Insurance<br>
+                        North Richland Hills, Texas<br>
+                        Serving all of Texas</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-item-icon">📞</div>
+                    <div class="contact-item-content">
+                        <h4>Phone</h4>
+                        <p><a href="tel:+1-XXX-XXX-XXXX">Main: (XXX) XXX-XXXX</a><br>
+                        <a href="tel:+1-XXX-XXX-XXXX">Government Relations: (XXX) XXX-XXXX</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-item-icon">✉️</div>
+                    <div class="contact-item-content">
+                        <h4>Email</h4>
+                        <p><a href="/cdn-cgi/l/email-protection#30595e565f70525c45554344514258554259445157551e535f5d"><span class="__cf_email__" data-cfemail="eb82858d84ab89879e8e989f8a99838e99829f8a8c8ec5888486">[email&#160;protected]</span></a><br>
+                        <a href="/cdn-cgi/l/email-protection#284f475e4d5a46454d465c684a445d4d5b5c495a404d5a415c494f4d064b4745"><span class="__cf_email__" data-cfemail="4c2b233a293e22212922380c2e2039293f382d3e24293e25382d2b29622f2321">[email&#160;protected]</span></a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-item-icon">⏰</div>
+                    <div class="contact-item-content">
+                        <h4>Business Hours</h4>
+                        <p>Monday - Friday: 8:00 AM - 6:00 PM CST<br>
+                        24/7 Emergency Claims Service</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3>Request a Consultation</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="organization">Organization/Entity *</label>
+                        <input type="text" id="organization" name="organization" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="type">Entity Type *</label>
+                        <select id="type" name="type" required>
+                            <option value="">Select type...</option>
+                            <option value="municipality">City/Municipality</option>
+                            <option value="county">County Government</option>
+                            <option value="school">School District</option>
+                            <option value="utility">Utility/Water District</option>
+                            <option value="emergency">Emergency Services</option>
+                            <option value="contractor">Contractor/Construction</option>
+                            <option value="commercial">Commercial Business</option>
+                            <option value="personal">Personal Insurance</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interest">Coverage Interest *</label>
+                        <select id="interest" name="interest" required>
+                            <option value="">Select coverage...</option>
+                            <option value="government">Government/Municipal Insurance</option>
+                            <option value="liability">General Liability</option>
+                            <option value="property">Property Coverage</option>
+                            <option value="workers-comp">Workers' Compensation</option>
+                            <option value="commercial">Commercial Insurance</option>
+                            <option value="auto">Auto/Fleet Insurance</option>
+                            <option value="personal">Personal Insurance</option>
+                            <option value="rfp">RFP Response Request</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Tell us about your insurance needs..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Request Consultation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="/mnt/user-data/uploads/BSH_Insurance.png" alt="Blue Star Heritage Insurance" class="footer-logo">
+                <p>Protecting Texas communities through comprehensive, reliable insurance solutions. Part of the Blue Star Equity Group family.</p>
+                <p style="margin-top: 20px;"><strong>Licensed & Regulated in Texas</strong></p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Solutions</a></li>
+                    <li><a href="#why-choose">Why Choose Us</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Government Insurance</a></li>
+                    <li><a href="#services">Commercial Coverage</a></li>
+                    <li><a href="#services">Personal Insurance</a></li>
+                    <li><a href="#services">Risk Management</a></li>
+                    <li><a href="#contact">Claims Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="#contact">File a Claim</a></li>
+                    <li><a href="#contact">RFP Responses</a></li>
+                    <li><a href="#contact">Client Portal</a></li>
+                    <li><a href="#contact">FAQs</a></li>
+                    <li><a href="#contact">Careers</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Blue Star Heritage Insurance. All rights reserved. | Part of Blue Star Equity Group | <a href="#" style="color: rgba(255,255,255,0.5);">Privacy Policy</a> | <a href="#" style="color: rgba(255,255,255,0.5);">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+     
