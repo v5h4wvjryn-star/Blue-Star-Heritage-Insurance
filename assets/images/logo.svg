@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Blue Star -->
+  <path d="M512 80 L590 340 L860 340 L650 490 L730 750 L512 600 L294 750 L374 490 L164 340 L434 340 Z"
+        fill="#1e4a7a"
+        stroke="none"/>
+
+  <!-- Red Stripes -->
+  <g transform="translate(512, 480)">
+    <!-- Stripe 1 -->
+    <rect x="-280" y="0" width="150" height="80"
+          transform="rotate(-35)"
+          fill="#b22234"/>
+
+    <!-- Stripe 2 -->
+    <rect x="-110" y="40" width="150" height="80"
+          transform="rotate(-35)"
+          fill="#b22234"/>
+
+    <!-- Stripe 3 -->
+    <rect x="60" y="80" width="150" height="80"
+          transform="rotate(-35)"
+          fill="#b22234"/>
+  </g>
+
+  <!-- Text: BLUE STAR -->
+  <text x="512" y="720"
+        font-family="'Georgia', serif"
+        font-size="120"
+        font-weight="700"
+        text-anchor="middle"
+        fill="#1e4a7a"
+        letter-spacing="8">BLUE STAR</text>
+
+  <!-- Text: HERITAGE -->
+  <text x="512" y="830"
+        font-family="'Georgia', serif"
+        font-size="120"
+        font-weight="700"
+        text-anchor="middle"
+        fill="#1e4a7a"
+        letter-spacing="8">HERITAGE</text>
+
+  <!-- Text: INSURANCE -->
+  <text x="512" y="940"
+        font-family="'Georgia', serif"
+        font-size="100"
+        font-weight="700"
+        text-anchor="middle"
+        fill="#b22234"
+        letter-spacing="10">INSURANCE</text>
+</svg>
